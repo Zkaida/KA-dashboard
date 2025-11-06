@@ -1,0 +1,27 @@
+trim => hapus spasi atau karakter lain, dalam email tidak boelh ada spasi. 
+?? => namanya nullsafe
+empty => kosong, ngeceknya bener bener kosong
+else if bisa lebih dari 1 karena itu masih seperti if, jika ingin 2 akun yang disingkirkan bisa menggunakan ||
+|| => atau 
+smtm => stetment 
+result => hasil
+-> artinya operator panah, digunakan untuk mengakses properti dan metode di dalam sebuah objek.
+. artinya hampir sama dengan operator panah
+
+bind_param(): Fungsi ini digunakan untuk mengikat variabel ke parameter kueri SQL.
+"s": String penanda tipe data. Huruf "s" secara spesifik memberitahu database bahwa parameter yang diikat adalah tipe data string.
+Tipe data lain juga bisa digunakan, misalnya "i" untuk integer, "d" untuk double, atau "b" untuk blob. ("s" tipe data)
+== / === itu mencocokkan, = itu sama dengan
+
+Fungsi isset() memeriksa apakah suatu variabel telah ditetapkan, artinya variabel tersebut harus dideklarasikan dan tidak bernilai NULL. Fungsi ini mengembalikan nilai true jika variabel ada dan bukan NULL, jika tidak maka mengembalikan nilai false.
+
+if (!is_dir(UPLOAD_DIR)): Bagian ini adalah kondisi.
+is_dir() adalah fungsi yang memeriksa apakah jalur yang diberikan adalah direktori yang valid.
+!is_dir() berarti "jika bukan direktori" atau "jika direktori tersebut tidak ada".
+UPLOAD_DIR adalah konstanta yang menyimpan jalur direktori tujuan.
+
+{ mkdir(UPLOAD_DIR, 0777, true); }: Bagian ini dijalankan jika kondisi di atas benar (direktori tidak ada).
+mkdir() adalah fungsi untuk membuat direktori baru.
+UPLOAD_DIR adalah nama direktori yang akan dibuat.
+0777 adalah mode izin yang memberikan izin baca, tulis, dan eksekusi kepada pemilik, grup, dan semua pengguna lain.
+true adalah argumen rekursif. Ini memastikan bahwa jika direktori induk tidak ada, PHP akan mencoba membuatnya secara otomatis. 
